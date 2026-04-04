@@ -23,6 +23,7 @@ distributing HTTP traffic across two Linux web servers.
 - How session persistence routes same source IP to same VM
 - How NICs register VMs into a load balancer backend pool
 - How to install and configure nginx web servers using Azure VM Run Command
+- How to diagnose and fix a failed nginx installation using Azure VM Run Command without SSH access
 - How to troubleshoot failed service installations on Azure VMs
 - Difference between load balancer frontend, backend pool, health probe, and rules
 
