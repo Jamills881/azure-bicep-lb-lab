@@ -60,3 +60,16 @@ Internet → Public IP → Load Balancer Frontend
              (nginx)          (nginx)
              10.1.1.4        10.1.1.5
 ```
+## Screenshots
+
+### Resource Group
+![Resource Group](lab2-resources.png)
+
+### Load Balancer Overview
+![Load Balancer](lab2-lb-overview.png)
+
+### Backend Pool - Both VMs Registered
+![Backend Pool](lab2-backend-pool.png)
+
+### NSG Inbound Security Rules
+![NSG Rules](lab2-nsg.png)
